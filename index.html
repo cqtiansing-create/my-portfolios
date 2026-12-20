@@ -46,14 +46,14 @@
     }
     .button:hover { transform: translateY(-2px); }
     .profile-wrap { display: flex; justify-content: center; }
-    .profile {
-      width: 260px; height: 260px; border-radius: 50%;
-      display: grid; place-items: center; text-align: center;
-      background: linear-gradient(135deg, var(--panel-light), #24445b);
-      border: 5px solid rgba(88,213,201,.65);
-      box-shadow: 0 0 55px rgba(88,213,201,.15);
-      color: var(--accent); font-size: 4rem; font-weight: 800;
-    }
+    .profile-photo {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #58d5c9;
+  box-shadow: 0 0 55px rgba(88,213,201,.15);
+}
     h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin: 0 0 10px; }
     .section-lead { color: var(--muted); margin: 0 0 30px; }
     .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
@@ -114,7 +114,9 @@
              <img src="profile.jpg" alt="Cedric's profile photo" class="profile-photo">
              Then add CSS: .profile-photo { width:260px; height:260px; object-fit:cover; border-radius:50%; border:5px solid var(--accent); }
         -->
-        <div class="profile" aria-label="Profile placeholder">CT</div>
+        <image src="profile.jpg"
+               alt="Cedric's Profile Picture"
+               class="profile-photo"
       </div>
     </section>
 
